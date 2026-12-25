@@ -18,3 +18,9 @@ __pycache__/
 source-wsq/
 *.txt
 tools/__pycache__/
+/.agents/
+/CLAUDE.md
+archive/
+**/FG-*
+**/AP-*
+* [2-9].*

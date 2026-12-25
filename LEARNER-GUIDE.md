@@ -1,7 +1,7 @@
 # Adobe Premiere Pro Masterclass — Learner Guide
 
 **Course code:** C387
-**Version:** v12 · 21 August 2026
+**Version:** v13 · 25 December 2026
 
 ## Purpose
 
@@ -28,6 +28,17 @@ This guide contains the detailed Premiere Pro procedures, evidence requirements 
 ## Starter-project compatibility
 
 The starter .prproj files are valid copies of the legacy Built By Life project. On a different computer or Premiere release, the project may upgrade and the original legacy media may appear offline. Choose **Offline All**, immediately use **Save As** inside the current lab folder, then import the supplied LabNN-Source.mp4. Never overwrite the supplied starter project. If Premiere offers to convert the project, retain both the original and converted copy.
+
+## Software Download (optional): LahLah Video
+
+LahLah Video is a free video editor for Mac and Windows. Every lab in this course uses Premiere Pro. Use LahLah Video for extra practice on your own computer. The links are also on slide 10.
+
+- LahLah Video, Mac, M1 chip or newer: [Download LahLahVideo_aarch64.dmg](https://github.com/alfredang/LahLahVideo/releases/latest/download/LahLahVideo_aarch64.dmg)
+- LahLah Video, Mac, Intel chip: [Download LahLahVideo_x64.dmg](https://github.com/alfredang/LahLahVideo/releases/latest/download/LahLahVideo_x64.dmg)
+- LahLah Video, Windows 10 or 11: [Download LahLahVideo_x64-setup.exe](https://github.com/alfredang/LahLahVideo/releases/latest/download/LahLahVideo_x64-setup.exe)
+- LahLah Video, source code and help: [https://github.com/alfredang/LahLahVideo](https://github.com/alfredang/LahLahVideo)
+
+If your computer warns you on first start: on a Mac open System Settings > Privacy & Security and click Open Anyway; on Windows click More info, then Run anyway.
 
 ## Topic 1 — Get Started on Premiere Pro
 

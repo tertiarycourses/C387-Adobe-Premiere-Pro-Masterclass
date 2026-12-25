@@ -1,7 +1,7 @@
 # Adobe Premiere Pro Masterclass — Labs
 
 **Course code:** C387
-**Version:** v12 · 21 August 2026
+**Version:** v13 · 25 December 2026
 
 Each lab is self-contained. Open its folder, read the guide, and work with the supplied Premiere Pro starter project and MP4 media. Save all outputs inside the same lab folder or your trainer-approved workspace.
 
@@ -17,3 +17,14 @@ Each lab is self-contained. Open its folder, read the guide, and work with the s
 8. [Lab 08 — Speed, Duration and Time Remapping](lab-08-speed-time-remap/README.md) — Create constant and variable speed treatments and verify motion quality.
 9. [Lab 09 — Colour Correction, Shot Matching and Review](lab-09-colour-match-review/README.md) — Correct exposure and white balance with scopes, match shots and record review changes.
 10. [Lab 10 — Captions, Reframe, QC and Final Export](lab-10-captions-reframe-export/README.md) — Finish titles/captions, create a vertical derivative, export verified deliverables and archive the project.
+
+## Software Download (optional): LahLah Video
+
+LahLah Video is a free video editor for Mac and Windows. Every lab in this course uses Premiere Pro. Use LahLah Video for extra practice on your own computer. The links are also on slide 10.
+
+- LahLah Video, Mac, M1 chip or newer: [Download LahLahVideo_aarch64.dmg](https://github.com/alfredang/LahLahVideo/releases/latest/download/LahLahVideo_aarch64.dmg)
+- LahLah Video, Mac, Intel chip: [Download LahLahVideo_x64.dmg](https://github.com/alfredang/LahLahVideo/releases/latest/download/LahLahVideo_x64.dmg)
+- LahLah Video, Windows 10 or 11: [Download LahLahVideo_x64-setup.exe](https://github.com/alfredang/LahLahVideo/releases/latest/download/LahLahVideo_x64-setup.exe)
+- LahLah Video, source code and help: [https://github.com/alfredang/LahLahVideo](https://github.com/alfredang/LahLahVideo)
+
+If your computer warns you on first start: on a Mac open System Settings > Privacy & Security and click Open Anyway; on Windows click More info, then Run anyway.

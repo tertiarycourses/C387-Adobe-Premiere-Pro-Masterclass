@@ -1,7 +1,7 @@
 # Lab 08 — Speed, Duration and Time Remapping
 
 **Course:** Adobe Premiere Pro Masterclass (`C387`)
-**Version:** v12 · 21 August 2026
+**Version:** v13 · 25 December 2026
 
 ## Scenario
 

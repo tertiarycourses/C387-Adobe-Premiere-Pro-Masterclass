@@ -1,7 +1,7 @@
 # Lab 05 — Dialogue Repair, Music and Keyframes
 
 **Course:** Adobe Premiere Pro Masterclass (`C387`)
-**Version:** v12 · 21 August 2026
+**Version:** v13 · 25 December 2026
 
 ## Scenario
 
